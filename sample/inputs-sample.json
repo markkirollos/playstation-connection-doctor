@@ -1,0 +1,15 @@
+{
+  "country": "Egypt",
+  "tier": "premium",
+  "console": "ps5",
+  "device": "phone",
+  "down": 18,
+  "up": 4,
+  "consoleLink": "wifi24",
+  "clientLink": "wifi5",
+  "nat": "3",
+  "rpEnabled": "unknown",
+  "rest": "no",
+  "account": "same",
+  "err": "away"
+}
